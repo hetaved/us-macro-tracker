@@ -6,7 +6,7 @@ Treasury yields moved that day**. It is not investment advice and is not meant f
 
 ![The tracker page, with current figures at the top, then the dual mandate](docs/screenshot.png)
 
-To see it, download `docs/index.html` and open it in a browser. It needs no setup.
+**See it live: https://hetaved.github.io/us-macro-tracker/**
 
 ## The problem
 
