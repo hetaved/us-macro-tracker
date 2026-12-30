@@ -1,0 +1,5 @@
+anthropic>=2.25,<3
+beautifulsoup4>=4.12
+httpx2>=2.18
+pydantic>=2.7
+pypdf>=5

@@ -1,0 +1,1330 @@
+[
+ {
+  "id": "auction-2026-12-28-5y",
+  "kind": "auction",
+  "period": "5-year note",
+  "released": "2026-12-28",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261228_4.pdf",
+  "figures": [
+   {
+    "name": "High Yield, %",
+    "value": 4.888,
+    "previous": 4.719,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Bid-to-Cover Ratio",
+    "value": 2.26,
+    "previous": 2.37,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Offering Amount, $ billion",
+    "value": 70.0,
+    "previous": 70.0,
+    "quote": null,
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": {
+   "dealers": 6859842500.0,
+   "direct": 20086897500.0,
+   "indirect": 42821863000.0,
+   "total": 69768603000.0
+  },
+  "entered": "assistant",
+  "checked": true,
+  "note": "",
+  "sheet": {
+   "interest_rate": 4.875,
+   "price": 99.942947,
+   "issued": "2026-12-31",
+   "matures": "2031-12-31",
+   "recognized": 158171887500,
+   "awarded": 70000002500
+  }
+ },
+ {
+  "id": "auction-2026-12-28-2y",
+  "kind": "auction",
+  "period": "2-year note",
+  "released": "2026-12-28",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261228_1.pdf",
+  "figures": [
+   {
+    "name": "High Yield, %",
+    "value": 4.864,
+    "previous": 4.7,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Bid-to-Cover Ratio",
+    "value": 2.47,
+    "previous": 2.65,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Offering Amount, $ billion",
+    "value": 69.0,
+    "previous": 69.0,
+    "quote": null,
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": {
+   "dealers": 6716600000.0,
+   "direct": 23264100000.0,
+   "indirect": 38168501000.0,
+   "total": 68149201000.0
+  },
+  "entered": "assistant",
+  "checked": true,
+  "note": "",
+  "sheet": {
+   "interest_rate": 4.75,
+   "price": 99.785216,
+   "issued": "2026-12-31",
+   "matures": "2028-12-31",
+   "recognized": 170697400000,
+   "awarded": 69000000000
+  }
+ },
+ {
+  "id": "pce-2026-12-23",
+  "kind": "pce",
+  "period": "November 2026",
+  "released": "2026-12-23",
+  "url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf",
+  "figures": [
+   {
+    "name": "PCE price index, change from one year ago",
+    "value": 3.8,
+    "previous": 3.8,
+    "quote": "From the same month one year ago, the PCE price index for November increased 3.8 percent.",
+    "remark": null
+   },
+   {
+    "name": "PCE price index excluding food and energy, change from one year ago",
+    "value": 3.4,
+    "previous": 3.3,
+    "quote": "Excluding food and energy, the PCE price index increased 3.4 percent from one year ago.",
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": null,
+  "entered": "assistant",
+  "checked": true,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "gdp-2026-12-23",
+  "kind": "gdp",
+  "period": "3rd quarter 2026 (third estimate)",
+  "released": "2026-12-23",
+  "url": "https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-3rd",
+  "figures": [
+   {
+    "name": "Real GDP, percent change from the preceding quarter at an annual rate",
+    "value": 4.3,
+    "previous": 4.3,
+    "quote": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026",
+    "remark": "Previous is the second estimate."
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "auction-2026-12-22-20y",
+  "kind": "auction",
+  "period": "20-year bond",
+  "released": "2026-12-22",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261222_3.pdf",
+  "figures": [
+   {
+    "name": "High Yield, %",
+    "value": 5.44,
+    "previous": 5.459,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Bid-to-Cover Ratio",
+    "value": 2.8,
+    "previous": 2.63,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Offering Amount, $ billion",
+    "value": 13.0,
+    "previous": 16.0,
+    "quote": null,
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": {
+   "dealers": 810391000.0,
+   "direct": 4159916000.0,
+   "indirect": 7957740000.0,
+   "total": 12928047000.0
+  },
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": {
+   "interest_rate": 5.375,
+   "price": 99.203188,
+   "issued": "2026-12-28",
+   "matures": "2046-11-15",
+   "recognized": 36392905100,
+   "awarded": 13000012100
+  }
+ },
+ {
+  "id": "cpi-2026-12-10",
+  "kind": "cpi",
+  "period": "November 2026",
+  "released": "2026-12-10",
+  "url": "https://www.bls.gov/news.release/cpi.htm",
+  "figures": [
+   {
+    "name": "All items, 12-month change",
+    "value": 3.7,
+    "previous": 3.7,
+    "quote": "The all items index rose 3.7 percent for the 12 months ending November.",
+    "remark": "The previous figure shown is September's, because October's was not published."
+   },
+   {
+    "name": "All items less food and energy, 12-month change",
+    "value": 2.9,
+    "previous": 2.6,
+    "quote": "The all items less food and energy index rose 2.9 percent over the year.",
+    "remark": "The previous figure shown is September's, because October's was not published."
+   },
+   {
+    "name": "All items, 1-month change, seasonally adjusted",
+    "value": -0.1,
+    "previous": 0.4,
+    "quote": "decreased 0.1 percent on a seasonally adjusted basis in November after rising 0.4 percent in October",
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": null,
+  "entered": "assistant",
+  "checked": true,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "auction-2026-12-10-30y",
+  "kind": "auction",
+  "period": "30-year bond",
+  "released": "2026-12-10",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261210_3.pdf",
+  "figures": [
+   {
+    "name": "High Yield, %",
+    "value": 5.3,
+    "previous": 5.441,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Bid-to-Cover Ratio",
+    "value": 2.57,
+    "previous": 2.36,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Offering Amount, $ billion",
+    "value": 22.0,
+    "previous": 25.0,
+    "quote": null,
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": {
+   "dealers": 1785960000.0,
+   "direct": 4632500000.0,
+   "indirect": 15550549500.0,
+   "total": 21969009500.0
+  },
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": {
+   "interest_rate": 5.375,
+   "price": 101.109583,
+   "issued": "2026-12-15",
+   "matures": "2056-11-15",
+   "recognized": 56576030800,
+   "awarded": 22000010300
+  }
+ },
+ {
+  "id": "fed-2026-12-09",
+  "kind": "fed",
+  "period": "December 2026 meeting",
+  "released": "2026-12-09",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "figures": [
+   {
+    "name": "Target range for the federal funds rate, upper limit",
+    "value": 4.25,
+    "previous": 4.0,
+    "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent",
+    "remark": null
+   }
+  ],
+  "details": [
+   "Vote: 12–0.",
+   "Statement: “Economic activity is expanding at a strong pace.” “Inflation remains elevated.”",
+   "Statement: “Job gains have kept pace with the workforce, and the unemployment rate has changed little.”",
+   "Economic projections: the median projection for the federal funds rate at the end of 2027 is 4.6 percent. The September projection was 4.1 percent.",
+   "The minutes are scheduled for 30 December 2026."
+  ],
+  "documents": {
+   "Economic projections": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
+  },
+  "buyers": null,
+  "entered": "assistant",
+  "checked": true,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "auction-2026-12-08-10y",
+  "kind": "auction",
+  "period": "10-year note",
+  "released": "2026-12-08",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261208_2.pdf",
+  "figures": [
+   {
+    "name": "High Yield, %",
+    "value": 4.977,
+    "previous": 5.02,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Bid-to-Cover Ratio",
+    "value": 2.64,
+    "previous": 2.46,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Offering Amount, $ billion",
+    "value": 39.0,
+    "previous": 42.0,
+    "quote": null,
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": {
+   "dealers": 1552000000.0,
+   "direct": 8762800000.0,
+   "indirect": 28470252400.0,
+   "total": 38785052400.0
+  },
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": {
+   "interest_rate": 5.0,
+   "price": 100.1699,
+   "issued": "2026-12-15",
+   "matures": "2036-11-15",
+   "recognized": 103072812100,
+   "awarded": 39000052500
+  }
+ },
+ {
+  "id": "auction-2026-12-07-3y",
+  "kind": "auction",
+  "period": "3-year note",
+  "released": "2026-12-07",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261207_3.pdf",
+  "figures": [
+   {
+    "name": "High Yield, %",
+    "value": 4.819,
+    "previous": 4.627,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Bid-to-Cover Ratio",
+    "value": 2.74,
+    "previous": 2.53,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Offering Amount, $ billion",
+    "value": 58.0,
+    "previous": 58.0,
+    "quote": null,
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": {
+   "dealers": 4533260000.0,
+   "direct": 12563714400.0,
+   "indirect": 40292039000.0,
+   "total": 57389013400.0
+  },
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": {
+   "interest_rate": 4.75,
+   "price": 99.809393,
+   "issued": "2026-12-15",
+   "matures": "2029-12-15",
+   "recognized": 158985699000,
+   "awarded": 58000051400
+  }
+ },
+ {
+  "id": "jobs-2026-12-04",
+  "kind": "jobs",
+  "period": "November 2026",
+  "released": "2026-12-04",
+  "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+  "figures": [
+   {
+    "name": "Unemployment rate",
+    "value": 4.0,
+    "previous": 4.1,
+    "quote": "the unemployment rate changed little at 4.0 percent",
+    "remark": null
+   },
+   {
+    "name": "Total nonfarm payroll employment, 1-month change",
+    "value": -6000,
+    "previous": 165000,
+    "quote": "Total nonfarm payroll employment was essentially unchanged in November (-6,000)",
+    "remark": "BLS has since revised October from +165,000 to +144,000."
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "pce-2026-11-25",
+  "kind": "pce",
+  "period": "October 2026",
+  "released": "2026-11-25",
+  "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+  "figures": [
+   {
+    "name": "PCE price index, change from one year ago",
+    "value": 3.8,
+    "previous": 3.6,
+    "quote": "From the same month one year ago, the PCE price index for October increased 3.8 percent.",
+    "remark": null
+   },
+   {
+    "name": "PCE price index excluding food and energy, change from one year ago",
+    "value": 3.3,
+    "previous": 3.1,
+    "quote": "Excluding food and energy, the PCE price index increased 3.3 percent from one year ago.",
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "gdp-2026-11-25",
+  "kind": "gdp",
+  "period": "3rd quarter 2026 (second estimate)",
+  "released": "2026-11-25",
+  "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+  "figures": [
+   {
+    "name": "Real GDP, percent change from the preceding quarter at an annual rate",
+    "value": 4.3,
+    "previous": 3.4,
+    "quote": "Real gross domestic product (GDP) increased at an annual rate of 4.3 percent in the third quarter of 2026",
+    "remark": "Previous is the advance estimate."
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "auction-2026-11-25-7y",
+  "kind": "auction",
+  "period": "7-year note",
+  "released": "2026-11-25",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261125_3.pdf",
+  "figures": [
+   {
+    "name": "High Yield, %",
+    "value": 4.708,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Bid-to-Cover Ratio",
+    "value": 2.43,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Offering Amount, $ billion",
+    "value": 44.0,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": {
+   "dealers": 3748000000.0,
+   "direct": 14445058100.0,
+   "indirect": 25325938800.0,
+   "total": 43518996900.0
+  },
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": {
+   "interest_rate": 4.625,
+   "price": 99.509884,
+   "issued": "2026-11-30",
+   "matures": "2033-11-30",
+   "recognized": 106923349000,
+   "awarded": 44000060900
+  }
+ },
+ {
+  "id": "auction-2026-11-24-5y",
+  "kind": "auction",
+  "period": "5-year note",
+  "released": "2026-11-24",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261124_3.pdf",
+  "figures": [
+   {
+    "name": "High Yield, %",
+    "value": 4.719,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Bid-to-Cover Ratio",
+    "value": 2.37,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Offering Amount, $ billion",
+    "value": 70.0,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": {
+   "dealers": 6258145000.0,
+   "direct": 25487450000.0,
+   "indirect": 37688467000.0,
+   "total": 69434062000.0
+  },
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": {
+   "interest_rate": 4.625,
+   "price": 99.58565,
+   "issued": "2026-11-30",
+   "matures": "2031-11-30",
+   "recognized": 165594763200,
+   "awarded": 70000038200
+  }
+ },
+ {
+  "id": "auction-2026-11-23-2y",
+  "kind": "auction",
+  "period": "2-year note",
+  "released": "2026-11-23",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261123_3.pdf",
+  "figures": [
+   {
+    "name": "High Yield, %",
+    "value": 4.7,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Bid-to-Cover Ratio",
+    "value": 2.65,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Offering Amount, $ billion",
+    "value": 69.0,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": {
+   "dealers": 7068326000.0,
+   "direct": 25869805700.0,
+   "indirect": 35029421000.0,
+   "total": 67967552700.0
+  },
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": {
+   "interest_rate": 4.625,
+   "price": 99.858415,
+   "issued": "2026-11-30",
+   "matures": "2028-11-30",
+   "recognized": 182770733600,
+   "awarded": 69000146300
+  }
+ },
+ {
+  "id": "auction-2026-11-18-20y",
+  "kind": "auction",
+  "period": "20-year bond",
+  "released": "2026-11-18",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261118_2.pdf",
+  "figures": [
+   {
+    "name": "High Yield, %",
+    "value": 5.459,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Bid-to-Cover Ratio",
+    "value": 2.63,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Offering Amount, $ billion",
+    "value": 16.0,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": {
+   "dealers": 2071000000.0,
+   "direct": 4235491700.0,
+   "indirect": 9532868700.0,
+   "total": 15839360400.0
+  },
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": {
+   "interest_rate": 5.375,
+   "price": 98.981008,
+   "issued": "2026-11-30",
+   "matures": "2046-11-15",
+   "recognized": 42109384200,
+   "awarded": 16000004600
+  }
+ },
+ {
+  "id": "auction-2026-11-12-30y",
+  "kind": "auction",
+  "period": "30-year bond",
+  "released": "2026-11-12",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261112_4.pdf",
+  "figures": [
+   {
+    "name": "High Yield, %",
+    "value": 5.441,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Bid-to-Cover Ratio",
+    "value": 2.36,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Offering Amount, $ billion",
+    "value": 25.0,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": {
+   "dealers": 2840322500.0,
+   "direct": 5112193100.0,
+   "indirect": 16987621000.0,
+   "total": 24940136600.0
+  },
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": {
+   "interest_rate": 5.375,
+   "price": 99.028979,
+   "issued": "2026-11-16",
+   "matures": "2056-11-15",
+   "recognized": 59046096200,
+   "awarded": 25000011800
+  }
+ },
+ {
+  "id": "cpi-2026-11-10",
+  "kind": "cpi",
+  "period": "October 2026",
+  "released": "2026-11-10",
+  "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+  "figures": [
+   {
+    "name": "All items, 12-month change",
+    "value": null,
+    "previous": 3.7,
+    "quote": null,
+    "remark": "Not published. BLS: “BLS cannot publish 12-month percent changes for October 2026 for indexes where October 2025 data are unavailable.” “BLS did not collect survey data for October 2025 because of a lapse in appropriations.”"
+   },
+   {
+    "name": "All items less food and energy, 12-month change",
+    "value": null,
+    "previous": 2.6,
+    "quote": null,
+    "remark": "Not published. BLS: “BLS cannot publish 12-month percent changes for October 2026 for indexes where October 2025 data are unavailable.” “BLS did not collect survey data for October 2025 because of a lapse in appropriations.”"
+   },
+   {
+    "name": "All items, 1-month change, seasonally adjusted",
+    "value": 0.4,
+    "previous": 0.6,
+    "quote": "increased 0.4 percent on a seasonally adjusted basis in October after rising 0.6 percent in September",
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "auction-2026-11-10-10y",
+  "kind": "auction",
+  "period": "10-year note",
+  "released": "2026-11-10",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261110_1.pdf",
+  "figures": [
+   {
+    "name": "High Yield, %",
+    "value": 5.02,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Bid-to-Cover Ratio",
+    "value": 2.46,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Offering Amount, $ billion",
+    "value": 42.0,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": {
+   "dealers": 4080513500.0,
+   "direct": 12109950200.0,
+   "indirect": 25566955000.0,
+   "total": 41757418700.0
+  },
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": {
+   "interest_rate": 5.0,
+   "price": 99.843952,
+   "issued": "2026-11-16",
+   "matures": "2036-11-15",
+   "recognized": 103302679000,
+   "awarded": 42000059700
+  }
+ },
+ {
+  "id": "auction-2026-11-09-3y",
+  "kind": "auction",
+  "period": "3-year note",
+  "released": "2026-11-09",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261109_3.pdf",
+  "figures": [
+   {
+    "name": "High Yield, %",
+    "value": 4.627,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Bid-to-Cover Ratio",
+    "value": 2.53,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Offering Amount, $ billion",
+    "value": 58.0,
+    "previous": null,
+    "quote": null,
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": {
+   "dealers": 5469479000.0,
+   "direct": 20213100000.0,
+   "indirect": 32010287000.0,
+   "total": 57692866000.0
+  },
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": {
+   "interest_rate": 4.625,
+   "price": 99.994175,
+   "issued": "2026-11-16",
+   "matures": "2029-11-15",
+   "recognized": 146616022800,
+   "awarded": 58000001800
+  }
+ },
+ {
+  "id": "jobs-2026-11-06",
+  "kind": "jobs",
+  "period": "October 2026",
+  "released": "2026-11-06",
+  "url": "https://www.bls.gov/news.release/archives/empsit_11062026.htm",
+  "figures": [
+   {
+    "name": "Unemployment rate",
+    "value": 4.1,
+    "previous": 4.2,
+    "quote": "the unemployment rate changed little at 4.1 percent",
+    "remark": null
+   },
+   {
+    "name": "Total nonfarm payroll employment, 1-month change",
+    "value": 165000,
+    "previous": 29000,
+    "quote": "Total nonfarm payroll employment rose by 165,000 in October",
+    "remark": "In this release, BLS showed September as +60,000."
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "pce-2026-10-29",
+  "kind": "pce",
+  "period": "September 2026",
+  "released": "2026-10-29",
+  "url": "https://www.bea.gov/sites/default/files/2026-10/pi0926.pdf",
+  "figures": [
+   {
+    "name": "PCE price index, change from one year ago",
+    "value": 3.6,
+    "previous": 3.4,
+    "quote": "From the same month one year ago, the PCE price index for September increased 3.6 percent.",
+    "remark": null
+   },
+   {
+    "name": "PCE price index excluding food and energy, change from one year ago",
+    "value": 3.1,
+    "previous": 3.0,
+    "quote": "Excluding food and energy, the PCE price index increased 3.1 percent from one year ago.",
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "gdp-2026-10-29",
+  "kind": "gdp",
+  "period": "3rd quarter 2026 (advance estimate)",
+  "released": "2026-10-29",
+  "url": "https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026",
+  "figures": [
+   {
+    "name": "Real GDP, percent change from the preceding quarter at an annual rate",
+    "value": 3.4,
+    "previous": 2.2,
+    "quote": "increased at an annual rate of 3.4 percent in the third quarter of 2026",
+    "remark": "Previous is the second quarter."
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "fed-2026-10-28",
+  "kind": "fed",
+  "period": "October 2026 meeting",
+  "released": "2026-10-28",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+  "figures": [
+   {
+    "name": "Target range for the federal funds rate, upper limit",
+    "value": 4.0,
+    "previous": 4.0,
+    "quote": "The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent",
+    "remark": null
+   }
+  ],
+  "details": [
+   "Vote: 10–2. Lisa D. Cook and Beth M. Hammack “preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.”",
+   "Statement: “Economic activity is expanding at a strong pace.” “Inflation remains elevated.”",
+   "Minutes: “almost all participants judged that, under their baseline outlooks for inflation and the labor market, further action to raise the target range for the federal funds rate […] would likely be appropriate”."
+  ],
+  "documents": {
+   "Minutes": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm"
+  },
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "cpi-2026-10-14",
+  "kind": "cpi",
+  "period": "September 2026",
+  "released": "2026-10-14",
+  "url": "https://www.bls.gov/news.release/archives/cpi_10142026.htm",
+  "figures": [
+   {
+    "name": "All items, 12-month change",
+    "value": 3.7,
+    "previous": 3.4,
+    "quote": "The all items index rose 3.7 percent for the 12 months ending September",
+    "remark": null
+   },
+   {
+    "name": "All items less food and energy, 12-month change",
+    "value": 2.6,
+    "previous": 2.4,
+    "quote": "The all items less food and energy index rose 2.6 percent over the year",
+    "remark": null
+   },
+   {
+    "name": "All items, 1-month change, seasonally adjusted",
+    "value": 0.6,
+    "previous": 0.4,
+    "quote": "increased 0.6 percent on a seasonally adjusted basis in September after rising 0.4 percent in August",
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "jobs-2026-10-02",
+  "kind": "jobs",
+  "period": "September 2026",
+  "released": "2026-10-02",
+  "url": "https://www.bls.gov/news.release/archives/empsit_10022026.htm",
+  "figures": [
+   {
+    "name": "Unemployment rate",
+    "value": 4.2,
+    "previous": 4.1,
+    "quote": "the unemployment rate (4.2 percent) changed little in September",
+    "remark": null
+   },
+   {
+    "name": "Total nonfarm payroll employment, 1-month change",
+    "value": 29000,
+    "previous": 162000,
+    "quote": "Total nonfarm payroll employment changed little in September (+29,000)",
+    "remark": "BLS revised August from +162,000 to +133,000."
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "pce-2026-09-30",
+  "kind": "pce",
+  "period": "August 2026",
+  "released": "2026-09-30",
+  "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-august-2026",
+  "figures": [
+   {
+    "name": "PCE price index, change from one year ago",
+    "value": 3.4,
+    "previous": 3.7,
+    "quote": "From the same month one year ago, the PCE price index for August increased 3.4 percent",
+    "remark": null
+   },
+   {
+    "name": "PCE price index excluding food and energy, change from one year ago",
+    "value": 3.0,
+    "previous": 3.3,
+    "quote": "Excluding food and energy, the PCE price index increased 3.0 percent from one year ago.",
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "fed-2026-09-16",
+  "kind": "fed",
+  "period": "September 2026 meeting",
+  "released": "2026-09-16",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+  "figures": [
+   {
+    "name": "Target range for the federal funds rate, upper limit",
+    "value": 4.0,
+    "previous": 3.75,
+    "quote": "raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent",
+    "remark": null
+   }
+  ],
+  "details": [
+   "Vote: 12–0.",
+   "Statement: “Economic activity is expanding at a solid pace.” “Inflation remains elevated.”",
+   "Minutes: “most participants assessed that another increase in the target range for the federal funds rate would likely be appropriate by year end.”"
+  ],
+  "documents": {
+   "Minutes": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260916.htm"
+  },
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "cpi-2026-09-11",
+  "kind": "cpi",
+  "period": "August 2026",
+  "released": "2026-09-11",
+  "url": "https://www.bls.gov/news.release/archives/cpi_09112026.htm",
+  "figures": [
+   {
+    "name": "All items, 12-month change",
+    "value": 3.4,
+    "previous": 3.4,
+    "quote": "The all items index rose 3.4 percent for the 12 months ending August as it did for the 12 months ending July.",
+    "remark": null
+   },
+   {
+    "name": "All items less food and energy, 12-month change",
+    "value": 2.4,
+    "previous": 2.5,
+    "quote": "The all items less food and energy index rose 2.4 percent over the year",
+    "remark": null
+   },
+   {
+    "name": "All items, 1-month change, seasonally adjusted",
+    "value": 0.4,
+    "previous": 0.1,
+    "quote": "increased 0.4 percent on a seasonally adjusted basis in August",
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "jobs-2026-09-04",
+  "kind": "jobs",
+  "period": "August 2026",
+  "released": "2026-09-04",
+  "url": "https://www.bls.gov/news.release/archives/empsit_09042026.htm",
+  "figures": [
+   {
+    "name": "Unemployment rate",
+    "value": 4.1,
+    "previous": 4.1,
+    "quote": "the unemployment rate was unchanged at 4.1 percent",
+    "remark": null
+   },
+   {
+    "name": "Total nonfarm payroll employment, 1-month change",
+    "value": 162000,
+    "previous": 21000,
+    "quote": "Total nonfarm payroll employment increased by 162,000 in August",
+    "remark": "The previous figure is July as revised in this release."
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "fed-2026-07-29",
+  "kind": "fed",
+  "period": "July 2026 meeting",
+  "released": "2026-07-29",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+  "figures": [
+   {
+    "name": "Target range for the federal funds rate, upper limit",
+    "value": 3.75,
+    "previous": 3.75,
+    "quote": "The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent",
+    "remark": null
+   }
+  ],
+  "details": [
+   "Vote: 9–3. Beth M. Hammack, Neel Kashkari and Lorie K. Logan “preferred to raise the target range for the federal funds rate by 1/4 percentage point at this meeting.”",
+   "Statement: “Inflation remains elevated relative to the Committee's 2 percent goal”.",
+   "Minutes: “Many participants assessed that policy tightening would likely be necessary if inflation did not decline.”"
+  ],
+  "documents": {
+   "Minutes": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260729.htm"
+  },
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "fed-2026-06-17",
+  "kind": "fed",
+  "period": "June 2026 meeting",
+  "released": "2026-06-17",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+  "figures": [
+   {
+    "name": "Target range for the federal funds rate, upper limit",
+    "value": 3.75,
+    "previous": 3.75,
+    "quote": "The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent",
+    "remark": null
+   }
+  ],
+  "details": [
+   "Vote: 12–0.",
+   "Statement: “Inflation remains elevated relative to the Committee's 2 percent goal”.",
+   "Minutes: “many participants indicated that the appropriate level of the federal funds rate would be within or slightly below the current target range at the end of this year.” “Many other participants, however, assessed that the appropriate level of the federal funds rate would be above the current target range at the end of this year.”"
+  ],
+  "documents": {
+   "Minutes": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260617.htm"
+  },
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "fed-2026-04-29",
+  "kind": "fed",
+  "period": "April 2026 meeting",
+  "released": "2026-04-29",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+  "figures": [
+   {
+    "name": "Target range for the federal funds rate, upper limit",
+    "value": 3.75,
+    "previous": 3.75,
+    "quote": "The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent",
+    "remark": null
+   }
+  ],
+  "details": [
+   "Vote: 8–4. Stephen I. Miran “preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting.” Beth M. Hammack, Neel Kashkari and Lorie K. Logan “supported maintaining the target range for the federal funds rate but did not support inclusion of an easing bias in the statement at this time.”",
+   "Statement: “Inflation is elevated, in part reflecting the recent increase in global energy prices.”",
+   "Minutes: “A majority of participants highlighted, however, that some policy firming would likely become appropriate if inflation were to continue to run persistently above 2 percent.”"
+  ],
+  "documents": {
+   "Minutes": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260429.htm"
+  },
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "fed-2026-03-18",
+  "kind": "fed",
+  "period": "March 2026 meeting",
+  "released": "2026-03-18",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+  "figures": [
+   {
+    "name": "Target range for the federal funds rate, upper limit",
+    "value": 3.75,
+    "previous": 3.75,
+    "quote": "The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent",
+    "remark": null
+   }
+  ],
+  "details": [
+   "Vote: 11–1. Stephen I. Miran “preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting.”",
+   "Statement: “Inflation remains somewhat elevated.”",
+   "Minutes: “Many participants judged that, in time, it would likely become appropriate to lower the target range”. “Some participants judged that there was a strong case for a two-sided description of the Committee's future interest rate decisions”."
+  ],
+  "documents": {
+   "Minutes": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260318.htm"
+  },
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ },
+ {
+  "id": "fed-2026-01-28",
+  "kind": "fed",
+  "period": "January 2026 meeting",
+  "released": "2026-01-28",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+  "figures": [
+   {
+    "name": "Target range for the federal funds rate, upper limit",
+    "value": 3.75,
+    "previous": 3.75,
+    "quote": "the Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent",
+    "remark": null
+   }
+  ],
+  "details": [
+   "Vote: 10–2. Stephen I. Miran and Christopher J. Waller “preferred to lower the target range for the federal funds rate by 1/4 percentage point at this meeting.”",
+   "Statement: “Available indicators suggest that economic activity has been expanding at a solid pace.” “Inflation remains somewhat elevated.”",
+   "Minutes: “Several participants commented that further downward adjustments to the target range for the federal funds rate would likely be appropriate if inflation were to decline in line with their expectations”."
+  ],
+  "documents": {
+   "Minutes": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20260128.htm"
+  },
+  "buyers": null,
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": null
+ }
+]

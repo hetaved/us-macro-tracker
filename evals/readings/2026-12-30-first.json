@@ -1,0 +1,257 @@
+{
+ "made": "2026-12-30",
+ "reader": "Claude Code's web reader, one question per page, without being shown the saved figures",
+ "question": "Auctions: \"using the accepted amounts\"",
+ "readings": [
+  {
+   "id": "auction-2026-12-28-5y",
+   "figures": [
+    4.888,
+    2.26,
+    70
+   ],
+   "buyers": {
+    "dealers": 6859842500,
+    "direct": 20096897500,
+    "indirect": 42970277000,
+    "total": 69768603000
+   }
+  },
+  {
+   "id": "auction-2026-12-28-2y",
+   "figures": [
+    4.864,
+    2.47,
+    69
+   ],
+   "buyers": {
+    "dealers": 6716600000,
+    "direct": 23274100000,
+    "indirect": 38656551300,
+    "total": 68149201000
+   }
+  },
+  {
+   "id": "auction-2026-12-22-20y",
+   "figures": [
+    5.44,
+    2.8,
+    13.0
+   ],
+   "buyers": {
+    "dealers": 810391000,
+    "direct": 4159916000,
+    "indirect": 7957740000,
+    "total": 12928047000
+   }
+  },
+  {
+   "id": "auction-2026-12-10-30y",
+   "figures": [
+    5.3,
+    2.57,
+    22
+   ],
+   "buyers": {
+    "dealers": 1785960000,
+    "direct": 4632500000,
+    "indirect": 15572466500,
+    "total": 21969009500
+   }
+  },
+  {
+   "id": "auction-2026-12-08-10y",
+   "figures": [
+    4.977,
+    2.64,
+    39
+   ],
+   "buyers": {
+    "dealers": 1552000000,
+    "direct": 8762800000,
+    "indirect": 28542839900,
+    "total": 38785052400
+   }
+  },
+  {
+   "id": "auction-2026-12-07-3y",
+   "figures": [
+    4.819,
+    2.74,
+    58
+   ],
+   "buyers": {
+    "dealers": 4533260000,
+    "direct": 12563714400,
+    "indirect": 40292039000,
+    "total": 57389013400
+   }
+  },
+  {
+   "id": "auction-2026-11-25-7y",
+   "figures": [
+    4.708,
+    2.43,
+    44
+   ],
+   "buyers": {
+    "dealers": 3748000000,
+    "direct": 14445058100,
+    "indirect": 25325938800,
+    "total": 43518996900
+   }
+  },
+  {
+   "id": "auction-2026-11-24-5y",
+   "figures": [
+    4.719,
+    2.37,
+    70
+   ],
+   "buyers": {
+    "dealers": 6258145000,
+    "direct": 25487450000,
+    "indirect": 37688467000,
+    "total": 69434062000
+   }
+  },
+  {
+   "id": "auction-2026-11-23-2y",
+   "figures": [
+    4.7,
+    2.65,
+    69
+   ],
+   "buyers": {
+    "dealers": 7068326000,
+    "direct": 25874805700,
+    "indirect": 35449258900,
+    "total": 67967552700
+   }
+  },
+  {
+   "id": "auction-2026-11-18-20y",
+   "figures": [
+    5.459,
+    2.63,
+    16
+   ],
+   "buyers": {
+    "dealers": 2071000000,
+    "direct": 4235491700,
+    "indirect": 9532868700,
+    "total": 15839360400
+   }
+  },
+  {
+   "id": "auction-2026-11-12-30y",
+   "figures": [
+    5.441,
+    2.36,
+    25
+   ],
+   "buyers": {
+    "dealers": 2840322500,
+    "direct": 5112193100,
+    "indirect": 16987621000,
+    "total": 24940136600
+   }
+  },
+  {
+   "id": "auction-2026-11-10-10y",
+   "figures": [
+    5.02,
+    2.46,
+    42
+   ],
+   "buyers": {
+    "dealers": 4080513500,
+    "direct": 12109950200,
+    "indirect": 25566955000,
+    "total": 41757418700
+   }
+  },
+  {
+   "id": "auction-2026-11-09-3y",
+   "figures": [
+    4.627,
+    2.53,
+    58
+   ],
+   "buyers": {
+    "dealers": 5.469,
+    "direct": 20.213,
+    "indirect": 32.01,
+    "total": 57.693
+   }
+  },
+  {
+   "id": "cpi-2026-12-10",
+   "figures": [
+    3.7,
+    2.9,
+    -0.1
+   ],
+   "buyers": null
+  },
+  {
+   "id": "cpi-2026-11-10",
+   "figures": [
+    null,
+    null,
+    0.4
+   ],
+   "buyers": null
+  },
+  {
+   "id": "cpi-2026-10-14",
+   "figures": [
+    3.7,
+    2.6,
+    0.6
+   ],
+   "buyers": null
+  },
+  {
+   "id": "cpi-2026-09-11",
+   "figures": [
+    3.4,
+    2.4,
+    0.4
+   ],
+   "buyers": null
+  },
+  {
+   "id": "pce-2026-12-23",
+   "figures": [
+    3.8,
+    3.4
+   ],
+   "buyers": null
+  },
+  {
+   "id": "pce-2026-11-25",
+   "figures": [
+    3.8,
+    3.3
+   ],
+   "buyers": null
+  },
+  {
+   "id": "pce-2026-10-29",
+   "figures": [
+    3.6,
+    3.1
+   ],
+   "buyers": null
+  },
+  {
+   "id": "pce-2026-09-30",
+   "figures": [
+    3.4,
+    3.0
+   ],
+   "buyers": null
+  }
+ ]
+}

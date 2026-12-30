@@ -1,0 +1,68 @@
+{
+ "now": [
+  {
+   "name": "Target range for the federal funds rate",
+   "value": "4.00% to 4.25%",
+   "as_of": "2026-12-10",
+   "url": "https://www.federalreserve.gov/monetarypolicy/openmarket.htm",
+   "plain": ""
+  },
+  {
+   "name": "Effective Federal Funds Rate (EFFR)",
+   "value": "4.14%",
+   "as_of": "2026-12-28",
+   "url": "https://www.newyorkfed.org/markets/reference-rates/effr",
+   "plain": "“calculated as a volume-weighted median of overnight federal funds transactions”",
+   "daily": "EFFR",
+   "source": [
+    "New York Fed",
+    "https://www.newyorkfed.org/markets/reference-rates/effr"
+   ]
+  },
+  {
+   "name": "Secured Overnight Financing Rate (SOFR)",
+   "value": "4.22%",
+   "as_of": "2026-12-28",
+   "url": "https://www.newyorkfed.org/markets/reference-rates/sofr",
+   "plain": "“a broad measure of the cost of borrowing cash overnight collateralized by Treasury securities.”",
+   "daily": "SOFR",
+   "source": [
+    "New York Fed",
+    "https://www.newyorkfed.org/markets/reference-rates/sofr"
+   ]
+  },
+  {
+   "name": "Interest rate paid on reserve balances",
+   "value": "4.15%",
+   "as_of": "2026-12-10",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+   "plain": "“Interest paid on funds that banks hold in their reserve balance accounts at their Federal Reserve Bank.”",
+   "source": [
+    "The Fed Explained",
+    "https://www.federalreserve.gov/aboutthefed/files/the-fed-explained.pdf"
+   ]
+  },
+  {
+   "name": "Overnight reverse repurchase agreement offering rate",
+   "value": "4.00%",
+   "as_of": "2026-12-10",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+   "plain": "“the maximum interest rate the Federal Reserve is willing to pay in an ON RRP operation.”",
+   "source": [
+    "The Fed Explained",
+    "https://www.federalreserve.gov/aboutthefed/files/the-fed-explained.pdf"
+   ]
+  },
+  {
+   "name": "Primary credit rate",
+   "value": "4.25%",
+   "as_of": "2026-12-10",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+   "plain": "“The rate charged for discounts made and advances extended under the Federal Reserve's primary credit discount window program”",
+   "source": [
+    "Federal Reserve H.15",
+    "https://www.federalreserve.gov/releases/h15/"
+   ]
+  }
+ ]
+}
