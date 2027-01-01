@@ -1,6 +1,10 @@
 # US macro tracker
 
-A personal learning project that puts official US economic data on one page. For each Fed meeting, inflation, employment
+**This is a personal project.**
+
+**Last refreshed:** 1 Jan 2027, 11:11 IST
+
+It puts official US economic data on one page. For each Fed meeting, inflation, employment
 or GDP report and Treasury auction, it shows **what was announced and how far
 Treasury yields moved that day**. It is not investment advice and is not meant for trading decisions.
 
@@ -66,10 +70,14 @@ python -m macro add cpi                      # type in the figures. Also: pce, j
 python -m macro list                         # see the id of each release
 python -m macro note cpi-2027-01-13 "..."    # add a one-line note in your own words
 python -m macro checked cpi-2027-01-13       # mark that you compared it with the source
+python -m macro build --refreshed            # after checking every source, save the time as the last refresh
 ```
 
 The page updates each time. `add` looks up the earlier figures for you. If the download is blocked,
 save Treasury's yield file yourself and use `refresh --file`.
+
+The Refresh button on the public page works only for the owner. It opens a private page, where an AI assistant
+reads the official sources, runs the checks and updates this repository. For everyone else it is disabled.
 
 **Optional:** `python -m macro read cpi <address>` asks Claude to find the figures on the official
 page. Code then checks that each quoted sentence is really there. It needs the Claude API, which is
@@ -86,7 +94,7 @@ dates are in `data/coming.json`. Bill auctions, projections and statement senten
 |---|---|
 | Web page | Working, with real figures |
 | Adding a release by hand | Working |
-| Automated tests | 39 passing, without using the internet |
+| Automated tests | 40 passing, without using the internet |
 | `refresh` and `read` | Written, but not yet run against the live websites or the Claude API |
 | Figures compared with the source by a person | **5 of 37 so far.** The bill auctions, projections and statement sentences haven't been checked by a person yet. `python -m macro list` shows which. |
 

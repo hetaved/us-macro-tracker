@@ -27,6 +27,7 @@ def workspace(tmp_path, monkeypatch):
     shutil.copytree(store.DATA, tmp_path / "data")
     monkeypatch.setattr(store, "DATA", tmp_path / "data")
     monkeypatch.setattr(store, "PAGE", tmp_path / "docs" / "index.html")
+    monkeypatch.setattr(store, "README", tmp_path / "README.md")
     return tmp_path
 
 
@@ -269,3 +270,13 @@ def test_projections_and_statements_are_complete():
     statements = json.loads((store.DATA / "statements.json").read_text("utf-8"))
     assert set(statements["said"]) == {r.id for r in store.load() if r.kind == "fed"}
     assert all(len(said) == len(statements["topics"]) for said in statements["said"].values())
+
+
+def test_refresh_time_reaches_the_page_and_the_readme(workspace, monkeypatch):
+    store.README.write_text("# Title\n\n**Last refreshed:** old\n\nText\n", "utf-8")
+    run(monkeypatch, "build")
+    assert store.README.read_text("utf-8").count("old") == 1
+    run(monkeypatch, "build", "--refreshed")
+    saved = (store.DATA / "refreshed.txt").read_text("utf-8").strip()
+    assert saved.endswith("IST") and f"Last refreshed: {saved}" in store.PAGE.read_text("utf-8")
+    assert store.README.read_text("utf-8") == f"# Title\n\n**Last refreshed:** {saved}\n\nText\n"

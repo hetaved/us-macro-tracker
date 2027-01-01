@@ -1,7 +1,10 @@
 """Saves releases and builds the web page."""
 
 import json
+import re
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 from . import yields
 from .guides import GUIDES
@@ -11,6 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 TEMPLATE = ROOT / "site" / "template.html"
 PAGE = ROOT / "docs" / "index.html"
+README = ROOT / "README.md"
 
 
 RATES_SOURCE = "https://markets.newyorkfed.org/api/rates/all/latest.json"
@@ -75,6 +79,15 @@ def change(release_id: str, **fields) -> None:
     save([r.model_copy(update=fields) if r.id == release_id else r for r in releases])
 
 
+def mark_refreshed() -> None:
+    """Saves the time of a full refresh, for the page and the README. Use it only after checking the official sources."""
+    now = datetime.now(ZoneInfo("Asia/Kolkata"))
+    text = f"{now.day} {now:%b %Y}, {now:%H:%M} IST"
+    (DATA / "refreshed.txt").write_text(text + "\n", "utf-8")
+    readme = README.read_text("utf-8")
+    README.write_text(re.sub(r"(?m)^(\*\*Last refreshed:\*\*).*$", rf"\1 {text}", readme), "utf-8")
+
+
 def build() -> Path:
     daily = yields.load(DATA / "yields.csv")
     curves = yields.load_curves(DATA / "curves.csv")
@@ -93,5 +106,7 @@ def build() -> Path:
     # "<" is escaped so that saved text can never become part of the page's code.
     text = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
     PAGE.parent.mkdir(exist_ok=True)
-    PAGE.write_text(TEMPLATE.read_text("utf-8").replace("__DATA__", text), "utf-8")
+    refreshed = (DATA / "refreshed.txt").read_text("utf-8").strip()
+    page = TEMPLATE.read_text("utf-8").replace("__REFRESHED__", refreshed)
+    PAGE.write_text(page.replace("__DATA__", text), "utf-8")
     return PAGE

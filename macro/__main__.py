@@ -116,6 +116,8 @@ def cmd_list(args) -> None:
 
 
 def cmd_build(args) -> None:
+    if args.refreshed:
+        store.mark_refreshed()
     print("Page updated:", store.build())
 
 
@@ -140,7 +142,8 @@ def main() -> None:
     note.add_argument("text")
     command("checked", cmd_checked, "mark that you compared a release with its source").add_argument("id")
     command("list", cmd_list, "show the ids of saved releases")
-    command("build", cmd_build, "rebuild the page")
+    command("build", cmd_build, "rebuild the page").add_argument(
+        "--refreshed", action="store_true", help="also save the time now as the last refresh")
 
     args = parser.parse_args()
     try:
