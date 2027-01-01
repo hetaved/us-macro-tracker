@@ -1,5 +1,54 @@
 [
  {
+  "id": "auction-2026-12-29-7y",
+  "kind": "auction",
+  "period": "7-year note",
+  "released": "2026-12-29",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261229_2.pdf",
+  "figures": [
+   {
+    "name": "High Yield, %",
+    "value": 4.985,
+    "previous": 4.708,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Bid-to-Cover Ratio",
+    "value": 2.3,
+    "previous": 2.43,
+    "quote": null,
+    "remark": null
+   },
+   {
+    "name": "Offering Amount, $ billion",
+    "value": 44.0,
+    "previous": 44.0,
+    "quote": null,
+    "remark": null
+   }
+  ],
+  "details": [],
+  "documents": {},
+  "buyers": {
+   "dealers": 6787156000.0,
+   "direct": 14926900000.0,
+   "indirect": 22175005800.0,
+   "total": 43889061800.0
+  },
+  "entered": "assistant",
+  "checked": false,
+  "note": "",
+  "sheet": {
+   "interest_rate": 4.875,
+   "price": 99.356666,
+   "issued": "2026-12-31",
+   "matures": "2033-12-31",
+   "recognized": 101004610800,
+   "awarded": 44000015600
+  }
+ },
+ {
   "id": "auction-2026-12-28-5y",
   "kind": "auction",
   "period": "5-year note",
@@ -305,9 +354,10 @@
    "Statement: “Economic activity is expanding at a strong pace.” “Inflation remains elevated.”",
    "Statement: “Job gains have kept pace with the workforce, and the unemployment rate has changed little.”",
    "Economic projections: the median projection for the federal funds rate at the end of 2027 is 4.6 percent. The September projection was 4.1 percent.",
-   "The minutes are scheduled for 30 December 2026."
+   "Minutes: “almost all participants judged that further increases in the target range for the federal funds rate […] would likely be appropriate”."
   ],
   "documents": {
+   "Minutes": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
    "Economic projections": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm"
   },
   "buyers": null,

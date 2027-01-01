@@ -1,24 +1,24 @@
 [
  {
   "term": "4-week",
-  "date": "2026-12-24",
-  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261224_1.pdf",
-  "high_rate": 4.165,
-  "investment_rate": 4.237,
-  "bid_to_cover": 2.89,
+  "date": "2026-12-31",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261231_1.pdf",
+  "high_rate": 4.18,
+  "investment_rate": 4.252,
+  "bid_to_cover": 2.99,
   "offering": 90,
   "buyers": {
-   "dealers": 22953200000,
-   "direct": 4000000000,
-   "indirect": 55672329000,
-   "total": 82625529000
+   "dealers": 25527344000,
+   "direct": 2274230000,
+   "indirect": 54770854500,
+   "total": 82572428500
   },
   "previous": {
-   "date": "2026-12-17",
-   "high_rate": 4.135,
-   "investment_rate": 4.206,
-   "bid_to_cover": 2.94,
-   "offering": 100
+   "date": "2026-12-24",
+   "high_rate": 4.165,
+   "investment_rate": 4.237,
+   "bid_to_cover": 2.89,
+   "offering": 90
   }
  },
  {
@@ -45,23 +45,23 @@
  },
  {
   "term": "8-week",
-  "date": "2026-12-24",
-  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261224_2.pdf",
-  "high_rate": 4.295,
-  "investment_rate": 4.384,
-  "bid_to_cover": 3.07,
+  "date": "2026-12-31",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261231_2.pdf",
+  "high_rate": 4.29,
+  "investment_rate": 4.379,
+  "bid_to_cover": 2.73,
   "offering": 95,
   "buyers": {
-   "dealers": 21220500000,
-   "direct": 6220600000,
-   "indirect": 65015541000,
-   "total": 92456641000
+   "dealers": 27579140000,
+   "direct": 5238060000,
+   "indirect": 58987407000,
+   "total": 91804607000
   },
   "previous": {
-   "date": "2026-12-17",
-   "high_rate": 4.245,
-   "investment_rate": 4.333,
-   "bid_to_cover": 2.81,
+   "date": "2026-12-24",
+   "high_rate": 4.295,
+   "investment_rate": 4.384,
+   "bid_to_cover": 3.07,
    "offering": 95
   }
  },
@@ -89,23 +89,23 @@
  },
  {
   "term": "17-week",
-  "date": "2026-12-23",
-  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261223_2.pdf",
-  "high_rate": 4.435,
-  "investment_rate": 4.563,
-  "bid_to_cover": 2.96,
+  "date": "2026-12-30",
+  "url": "https://fiscaldata.treasury.gov/static-data/published-reports/auctions-query/results/R_20261230_1.pdf",
+  "high_rate": 4.43,
+  "investment_rate": 4.558,
+  "bid_to_cover": 3.15,
   "offering": 75,
   "buyers": {
-   "dealers": 27775825000,
-   "direct": 5676950000,
-   "indirect": 40354175000,
-   "total": 73806950000
+   "dealers": 30595555000,
+   "direct": 3891620000,
+   "indirect": 38592070000,
+   "total": 73079245000
   },
   "previous": {
-   "date": "2026-12-16",
-   "high_rate": 4.365,
-   "investment_rate": 4.49,
-   "bid_to_cover": 3.14,
+   "date": "2026-12-23",
+   "high_rate": 4.435,
+   "investment_rate": 4.563,
+   "bid_to_cover": 2.96,
    "offering": 75
   }
  },

@@ -36,7 +36,7 @@ the page works out itself is labelled "Calculated here". It gives no opinion on 
 | Yield curve | Yields from one month to 30 years for any trading day you choose, compared with another day, and the 10-year minus 2-year gap. Every line chart shows exact values on hover, tap or arrow keys | Treasury |
 | Yields | 2-year and 10-year, every trading day | Treasury |
 
-The first version has 36 events from 2026, plus the bill auctions. Yields and FOMC meetings start in January, inflation and employment
+The first version has 37 events from 2026, plus the bill auctions. Yields and FOMC meetings start in January, inflation and employment
 reports in September, GDP in October, and auctions in November.
 
 **One thing it shows:** on 9 December 2026 the Fed raised rates, yet the 10-year yield *fell* by 9
@@ -88,9 +88,9 @@ dates are in `data/coming.json`. Bill auctions, projections and statement senten
 | Adding a release by hand | Working |
 | Automated tests | 39 passing, without using the internet |
 | `refresh` and `read` | Written, but not yet run against the live websites or the Claude API |
-| Figures compared with the source by a person | **5 of 36 so far.** The bill auctions, projections and statement sentences haven't been checked by a person yet. `python -m macro list` shows which. |
+| Figures compared with the source by a person | **5 of 37 so far.** The bill auctions, projections and statement sentences haven't been checked by a person yet. `python -m macro list` shows which. |
 
-An AI assistant collected all 36 events, and the quoted official wording, from the official pages. The code checks passed on all
+An AI assistant collected all 37 events, and the quoted official wording, from the official pages. The code checks passed on all
 of them, but they can't catch a sentence that was copied wrongly, so each still needs a person to
 compare it with its source.
 
@@ -114,8 +114,8 @@ time, and counts how many the checks notice.
 | **All** | **96 of 212 (45%)** | **148 of 212 (70%)** |
 
 The table is for the first 29 entries. With the employment and GDP reports added, the checks caught 183 of 250 (73%).
-After a further fix for auctions, they catch **237 of 250 (95%)**.
-There were no false alarms on the 36 real entries. The fixes were made after seeing the first run, so
+After a further fix for auctions, and with one more auction added, they catch **248 of 261 (95%)**.
+There were no false alarms on the 37 real entries. The fixes were made after seeing the first run, so
 expect a lower score on kinds of mistake that aren't listed here. The auction fix recalculates the high yield with
 Treasury's price formula (31 CFR 356, Appendix B), and the bid-to-cover ratio and offering amount from the
 awarded amounts. Of the 13 still missed, 9 are "before" figures on the oldest entry of each kind, which has
